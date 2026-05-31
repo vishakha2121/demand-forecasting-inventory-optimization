@@ -1,0 +1,6 @@
+id,name,category,sku,unit_price,lead_time_days,holding_cost_percent
+1,Laptop,Electronics,LAP001,999.99,5,0.25
+2,Smartphone,Electronics,PHN001,699.99,4,0.25
+3,Headphones,Electronics,HD001,49.99,3,0.20
+4,Keyboard,Accessories,KB001,29.99,3,0.20
+5,Mouse,Accessories,MS001,19.99,2,0.20

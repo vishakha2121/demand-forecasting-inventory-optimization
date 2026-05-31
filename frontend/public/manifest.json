@@ -1,0 +1,9 @@
+{
+  "short_name": "DemandForecast",
+  "name": "Demand Forecasting & Inventory Optimization Platform",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#3b82f6",
+  "background_color": "#ffffff"
+}
